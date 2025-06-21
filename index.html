@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASCII Banner Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="panel">
+    <h1>ASCII Banner Maker</h1>
+    <p>Type a title and generate a text banner to copy.</p>
+
+    <label for="title">Title</label>
+    <input id="title" type="text" value="my project" />
+
+    <label for="border">Border char</label>
+    <input id="border" type="text" value="#" maxlength="1" />
+
+    <div class="buttons">
+      <button id="make">make banner</button>
+      <button id="copy">copy</button>
+    </div>
+
+    <pre id="output"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
